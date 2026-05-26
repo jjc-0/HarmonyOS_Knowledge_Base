@@ -1,0 +1,54 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/jjc/.ohos/config/openharmony/default_shixi_project-main_GC1V1A6jbZ2U_SsBnSAio1rM61DH6Mey6K79hsXnw4g=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B314B96A415992BADA9D7790CA1077BEB7C3FDBAC8CE51A2D9B6D89063EAB6105AB45473CF1ACC4",
+          "profile": "C:/Users/jjc/.ohos/config/openharmony/default_shixi_project-main_GC1V1A6jbZ2U_SsBnSAio1rM61DH6Mey6K79hsXnw4g=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/jjc/.ohos/config/openharmony/default_shixi_project-main_GC1V1A6jbZ2U_SsBnSAio1rM61DH6Mey6K79hsXnw4g=.p12",
+          "storePassword": "0000001BEEB40A577046AC5AE2CD511A3B18592E14866EDA3D2B19F69306974F869CE537776DF438BB81AD"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.4(16)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

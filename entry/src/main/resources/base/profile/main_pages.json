@@ -1,0 +1,24 @@
+{
+  "src": [
+    "pages/Advertising",
+    "pages/Index",
+    "pages/LoginPage",
+    "pages/PrivacyPolicyPage",
+    "pages/UserPolicyPage",
+    "pages/ ChatPage",
+    "views/Home/ArticleInfo",
+    "views/Learn/Learn",
+    "views/Learn/LearnTarget",
+    "views/Mine/MineInfo",
+    "views/Mine/AboutUS",
+    "views/Mine/SetUp",
+    "views/Mine/MineCollect",
+    "views/Mine/MineLike",
+    "views/Message/MessageList",
+    "views/Learn/Clock",
+    "views/Learn/LearnTool",
+    "views/Learn/ClockRecord",
+    "views/Learn/LearnContent",
+    "views/Learn/LearnList"
+  ]
+}
